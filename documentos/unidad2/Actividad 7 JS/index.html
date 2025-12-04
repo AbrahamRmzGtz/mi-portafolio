@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reproductor de Música</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-container">
+        <div class="player-container">
+            <div class="player-header">
+                <h1 id="title"></h1>
+            </div>
+
+            <div class="album-art-container" id="albumArt">
+                <img src="imgs/album1.jpg" alt="Album Art" id="albumImage">
+            </div>
+
+            <div class="visualizer-container">
+            </div>
+
+            <div class="controls-container">
+                <div class="control-buttons">
+                    <button id="pre" class="control-btn">
+                        <img src="imgs/prev.png" alt="Previous">
+                    </button>
+                    <button id="play" class="control-btn play-btn">
+                        <img src="imgs/play.png" alt="Play">
+                    </button>
+                    <button id="next" class="control-btn">
+                        <img src="imgs/next.png" alt="Next">
+                    </button>
+                </div>
+
+                <div class="duration-container">
+                    <input type="range" id="duration_slider" min="0" max="100" value="0" onchange="change_duration()">
+                    <div id="show_duration" class="duration-display">0:00 / 0:00</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

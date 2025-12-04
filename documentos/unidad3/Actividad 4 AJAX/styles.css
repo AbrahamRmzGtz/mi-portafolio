@@ -1,0 +1,160 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 20px;
+}
+
+.contenedor {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #8B4513;
+    margin-bottom: 20px;
+}
+
+.menu-navegacion {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.menu-navegacion button {
+    background-color: #8B4513;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 0 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.menu-navegacion button:hover {
+    background-color: #A0522D;
+}
+
+#contenido {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #fafafa;
+    border-radius: 5px;
+}
+
+#seccion-inicio {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+#seccion-inicio h2 {
+    color: #8B4513;
+    margin-bottom: 15px;
+}
+
+#seccion-inicio p {
+    color: #666;
+    font-size: 18px;
+}
+
+.categoria {
+    background-color: white;
+    margin: 15px 0;
+    padding: 15px;
+    border-radius: 5px;
+    border-left: 4px solid #8B4513;
+}
+
+.categoria h3 {
+    color: #8B4513;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+}
+
+.producto {
+    padding: 8px 0;
+    border-bottom: 1px dotted #ddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.producto:last-child {
+    border-bottom: none;
+}
+
+.nombre-producto {
+    font-weight: bold;
+    color: #333;
+}
+
+.precio {
+    color: #8B4513;
+    font-weight: bold;
+}
+
+.producto p {
+    margin: 3px 0;
+    color: #666;
+    font-size: 12px;
+}
+
+#form-pedido {
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+#form-pedido label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    color: #8B4513;
+    font-weight: bold;
+}
+
+#form-pedido input, #form-pedido select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    margin-bottom: 10px;
+}
+
+#form-pedido button {
+    background-color: #8B4513;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+#form-pedido button:hover {
+    background-color: #A0522D;
+}
+
+#seccion-contacto {
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+#seccion-contacto p {
+    margin: 10px 0;
+    padding: 8px;
+    border-left: 3px solid #8B4513;
+    background-color: #f9f9f9;
+}
+
+#seccion-contacto strong {
+    color: #8B4513;
+}
+

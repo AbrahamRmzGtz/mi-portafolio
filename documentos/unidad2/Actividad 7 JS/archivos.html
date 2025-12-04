@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Archivos - Actividad 7 JS</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+        }
+        .file-list {
+            list-style: none;
+            padding: 0;
+            margin: 20px 0;
+        }
+        .file-item {
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            margin: 10px 0;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid #3498db;
+            transition: background 0.3s ease;
+        }
+        .file-item:hover {
+            background: #e9ecef;
+        }
+        .file-icon {
+            margin-right: 15px;
+            font-size: 20px;
+        }
+        .file-info {
+            flex-grow: 1;
+        }
+        .file-name {
+            font-weight: bold;
+            color: #2c3e50;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        .file-name:hover {
+            color: #3498db;
+        }
+        .file-description {
+            color: #7f8c8d;
+            font-size: 14px;
+            margin-top: 5px;
+        }
+        .folder-icon {
+            color: #f39c12;
+        }
+        .html-icon {
+            color: #e74c3c;
+        }
+        .css-icon {
+            color: #9b59b6;
+        }
+        .js-icon {
+            color: #f1c40f;
+        }
+        .music-icon {
+            color: #e67e22;
+        }
+        .back-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 20px;
+            transition: background 0.3s ease;
+        }
+        .back-btn:hover {
+            background: #2980b9;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1> Archivos de la Actividad 7</h1>
+        <p><strong>Proyecto:</strong> Reproductor de Música Web</p>
+        
+        <ul class="file-list">
+            <li class="file-item">
+                <span class="file-icon html-icon"></span>
+                <div class="file-info">
+                    <a href="index.html" class="file-name" target="_blank">index.html</a>
+                    <div class="file-description">Interfaz principal del reproductor</div>
+                </div>
+            </li>
+            
+            <li class="file-item">
+                <span class="file-icon js-icon"></span>
+                <div class="file-info">
+                    <a href="script.js" class="file-name" target="_blank">script.js</a>
+                    <div class="file-description">Lógica del reproductor y controles de audio</div>
+                </div>
+            </li>
+            
+            <li class="file-item">
+                <span class="file-icon css-icon"></span>
+                <div class="file-info">
+                    <a href="style.css" class="file-name" target="_blank">style.css</a>
+                    <div class="file-description">Estilos CSS para el diseño del reproductor</div>
+                </div>
+            </li>
+            
+            <li class="file-item">
+                <span class="file-icon folder-icon"></span>
+                <div class="file-info">
+                    <a href="imgs/" class="file-name" target="_blank">imgs/</a>
+                    <div class="file-description">Carpeta con imágenes de controles y carátulas</div>
+                </div>
+            </li>
+            
+            <li class="file-item">
+                <span class="file-icon music-icon"></span>
+                <div class="file-info">
+                    <a href="Songs/" class="file-name" target="_blank">Songs/</a>
+                    <div class="file-description">Carpeta con archivos de audio MP3</div>
+                </div>
+            </li>
+        </ul>
+        
+        <a href="../../../index.html" class="back-btn">← Volver al Portafolio</a>
+    </div>
+</body>
+</html>

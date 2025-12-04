@@ -1,0 +1,95 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background: #f5f5f5;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+    display: flex;
+    gap: 20px;
+}
+
+.form-section {
+    flex: 1;
+}
+
+#imcForm {
+    background: white;
+    padding: 15px;
+    border: 1px solid #ccc;
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #007cba;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #005a87;
+}
+
+#resultado {
+    background: white;
+    padding: 15px;
+    border: 1px solid #ccc;
+    text-align: center;
+    display: none;
+}
+
+#resultado.mostrar {
+    display: block;
+}
+
+#imagenResultado {
+    background: white;
+    padding: 10px;
+    border: 1px solid #ccc;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.image-section {
+    flex: 1;
+}
+
+#imagenContainer {
+    background: white;
+    padding: 15px;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+#imagenIMC {
+    max-width: 100%;
+    height: 180px;
+}
+
+#imagenPeso {
+    max-width: 100%;
+    height: 120px;
+}
+

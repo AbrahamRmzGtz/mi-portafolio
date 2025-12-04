@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Memorama</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+<body>
+    <div class="header">
+        <h2>MEMORAMA</h2>
+        <div class="info">
+            <div class="timer-section">
+                <h3>Tiempo: </h3>
+                <p id="timer">2:00</p>
+            </div>
+            <div class="score-section">
+                <h3>Aciertos: </h3>
+                <p id="score">0</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="game-container">
+        <div id="game-grid" class="game-grid">
+        </div>
+    </div>
+    
+    <div class="controls">
+        <button id="start-btn" onclick="startGame()">Comenzar</button>
+        <button id="pause-btn" onclick="pauseGame()">Pausar</button>
+        <button id="reset-btn" onclick="resetGame()">Reiniciar</button>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Archivos - Actividad 3 PHP</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+        }
+        .file-list {
+            list-style: none;
+            padding: 0;
+            margin: 20px 0;
+        }
+        .file-item {
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            margin: 10px 0;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid #3498db;
+            transition: background 0.3s ease;
+        }
+        .file-item:hover {
+            background: #e9ecef;
+        }
+        .file-icon {
+            margin-right: 15px;
+            font-size: 20px;
+        }
+        .file-info {
+            flex-grow: 1;
+        }
+        .file-name {
+            font-weight: bold;
+            color: #2c3e50;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        .file-name:hover {
+            color: #3498db;
+        }
+        .file-description {
+            color: #7f8c8d;
+            font-size: 14px;
+            margin-top: 5px;
+        }
+        .php-icon {
+            color: #8993be;
+        }
+        .back-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 20px;
+            transition: background 0.3s ease;
+        }
+        .back-btn:hover {
+            background: #2980b9;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1> Archivos de la Actividad 3</h1>
+        <p><strong>Proyecto:</strong> Lista de Tareas con Temporizador en PHP</p>
+        
+        <ul class="file-list">
+            <li class="file-item">
+                <span class="file-icon php-icon"></span>
+                <div class="file-info">
+                    <a href="index.php" class="file-name" target="_blank">index.php</a>
+                    <div class="file-description">Página principal del sistema de tareas</div>
+                </div>
+            </li>
+            
+            <li class="file-item">
+                <span class="file-icon php-icon"></span>
+                <div class="file-info">
+                    <a href="guardar.php" class="file-name" target="_blank">guardar.php</a>
+                    <div class="file-description">Procesamiento de tareas y gestión de archivos</div>
+                </div>
+            </li>
+        </ul>
+        
+        <div style="margin-top: 20px; padding: 15px; background: #e8f4fd; border-radius: 8px;">
+            <h3 style="color: #2c3e50; margin-bottom: 10px;"> Archivos de datos generados:</h3>
+            <ul style="margin: 0; padding-left: 20px;">
+                <li><strong>pendientes.txt</strong> - Tareas pendientes por completar</li>
+                <li><strong>completadas.txt</strong> - Tareas terminadas exitosamente</li>
+                <li><strong>no_completadas.txt</strong> - Tareas que excedieron el tiempo límite</li>
+            </ul>
+        </div>
+        
+        <a href="../../../index.html" class="back-btn">← Volver al Portafolio</a>
+    </div>
+</body>
+</html>

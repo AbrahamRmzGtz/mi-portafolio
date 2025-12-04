@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualizador de Archivos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Visualizador de Archivos</h1>
+            <p>Selecciona un archivo PDF, Word o Excel para visualizar</p>
+        </header>
+        
+        <div class="upload-section">
+            <div class="drop-zone" id="dropZone">
+                <input type="file" id="fileInput" accept=".pdf,.doc,.docx,.xls,.xlsx" hidden>
+                <div class="upload-content">
+                    <div class="upload-icon">📄</div>
+                    <p>Arrastra tu archivo aquí o <span class="browse-link">navega</span></p>
+                    <small>Soporta: PDF, DOC, DOCX, XLS, XLSX (máx. 50MB)</small>
+                </div>
+            </div>
+        </div>
+
+        <div class="file-info" id="fileInfo" style="display: none;">
+            <div class="info-item">
+                <span class="label">Archivo:</span>
+                <span id="fileName"></span>
+            </div>
+            <div class="info-item">
+                <span class="label">Tamaño:</span>
+                <span id="fileSize"></span>
+            </div>
+            <div class="info-item">
+                <span class="label">Tipo:</span>
+                <span id="fileType"></span>
+            </div>
+        </div>
+
+        <div class="viewer-container" id="viewerContainer" style="display: none;">
+            <div class="viewer-header">
+                <button id="closeBtn" class="btn btn-close">Cerrar</button>
+            </div>
+            <div class="viewer-content" id="viewerContent">
+            </div>
+        </div>
+
+        <div class="loading" id="loading" style="display: none;">
+            <div class="spinner"></div>
+            <p>Cargando archivo...</p>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script src="https://unpkg.com/mammoth@1.6.0/mammoth.browser.min.js"></script>
+    <script src="https://unpkg.com/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

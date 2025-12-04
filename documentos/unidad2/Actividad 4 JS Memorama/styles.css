@@ -1,0 +1,170 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-image: url('img/fondo.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    text-align: center;
+    min-height: 100vh;
+}
+
+.header {
+    margin-bottom: 20px;
+}
+
+.header h2 {
+    color: white;
+    margin-bottom: 15px;
+    font-size: 2rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+    background-color: rgba(0,0,0,0.5);
+    padding: 10px 20px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+.info {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 20px;
+}
+
+.timer-section, .score-section {
+    background-color: rgba(255,255,255,0.9);
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 2px solid #ddd;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    backdrop-filter: blur(5px);
+}
+
+.timer-section h3, .score-section h3 {
+    margin: 0;
+    color: #666;
+    font-size: 1rem;
+}
+
+.timer-section p, .score-section p {
+    margin: 0;
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.game-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.game-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 8px;
+    max-width: 480px;
+    background-color: rgba(255,255,255,0.9);
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #ddd;
+    backdrop-filter: blur(5px);
+}
+
+.card {
+    width: 70px;
+    height: 70px;
+    background-color: #4169E1;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.card:hover {
+    background-color: #1E90FF;
+}
+
+.card.revealed {
+    background-color: #FFD700;
+    color: #333;
+}
+
+.card.matched {
+    background-color: #32CD32;
+    color: white;
+}
+
+.card.disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.controls button {
+    padding: 12px 20px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#start-btn {
+    background-color: #28a745;
+    color: white;
+}
+
+#start-btn:hover {
+    background-color: #218838;
+}
+
+#pause-btn {
+    background-color: #ffc107;
+    color: #333;
+}
+
+#pause-btn:hover {
+    background-color: #e0a800;
+}
+
+#reset-btn {
+    background-color: #dc3545;
+    color: white;
+}
+
+#reset-btn:hover {
+    background-color: #c82333;
+}
+
+.game-over {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.7);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.5rem;
+}
+
+.hidden {
+    display: none;
+}
